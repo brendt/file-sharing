@@ -23,7 +23,6 @@
         "google/recaptcha": "^1.2",
         "monolog/monolog": "^1.27",
         "nochso/html-compress-twig": "^2.0",
-        "paragonie/random_compat": ">=1 <9.99",
         "phpgangsta/googleauthenticator": "dev-master",
         "ramsey/uuid-doctrine": "^1.8",
         "slim/csrf": "^0.8.3",
